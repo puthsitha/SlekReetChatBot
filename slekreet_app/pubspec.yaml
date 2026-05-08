@@ -1,0 +1,53 @@
+name: slekreet
+description: "Sastra Slëk Rëet refers to traditional Khmer manuscripts, which are texts inscribed on processed T'rang tree palm leaves, representing a vital part of Cambodia's cultural, literary, and historical heritage. These ancient documents were meticulously prepared and served as a durable medium for recording knowledge and literature."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management — pinned to versions whose APIs match main.dart.
+  # hydrated_bloc 11.x exposes HydratedStorageDirectory (used in main.dart)
+  # and depends on bloc ^9.0.0, so flutter_bloc must also be 9.x.
+  flutter_bloc: ^9.0.0
+  bloc: ^9.0.0
+  hydrated_bloc: ^11.0.0
+  equatable: ^2.0.5
+
+  # Routing
+  go_router: ^14.2.0
+
+  # Storage / paths
+  path_provider: ^2.1.4
+
+  # Networking (used for SSE streaming from the backend)
+  http: ^1.2.2
+
+  # Runtime configuration loaded from a .env file
+  flutter_dotenv: ^5.2.1
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Bundled at build time so flutter_dotenv can read it at runtime.
+    - .env
+  # Add custom assets here as needed, e.g.
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
